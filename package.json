@@ -1,9 +1,9 @@
 {
-  "name": "wweb-mcp",
+  "name": "@iflow-mcp/fyimail-whatsapp-mcp2",
   "version": "0.2.0",
   "main": "dist/main.js",
   "bin": {
-    "wweb-mcp": "bin.js"
+    "iflow-mcp-fyimail-whatsapp-mcp2": "bin.js"
   },
   "scripts": {
     "build": "tsc",
